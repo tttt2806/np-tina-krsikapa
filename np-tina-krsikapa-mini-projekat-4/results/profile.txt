@@ -1,0 +1,18 @@
+timeit N=20000: 0.203s
+
+         1040015 function calls in 0.307 seconds
+
+   Ordered by: cumulative time
+   List reduced from 14 to 8 due to restriction <8>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.246    0.246    0.307    0.307 /Users/tinakrsikapa/Desktop/np-tina-krsikapa-mini-projekat-4/pipeline.py:22(slow_python)
+  1000000    0.055    0.000    0.055    0.000 {built-in method math.sqrt}
+    40000    0.003    0.000    0.003    0.000 {method 'append' of 'list' objects}
+        2    0.001    0.001    0.001    0.001 {method 'tolist' of 'numpy.ndarray' objects}
+        2    0.001    0.000    0.001    0.000 {built-in method numpy.array}
+        1    0.000    0.000    0.000    0.000 /Users/tinakrsikapa/Desktop/np-tina-krsikapa-mini-projekat-4/pipeline.py:38(_aggregate)
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        1    0.000    0.000    0.000    0.000 /Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/numpy/_core/numeric.py:98(zeros_like)
+
+
